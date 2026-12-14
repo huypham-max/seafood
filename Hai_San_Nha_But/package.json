@@ -1,0 +1,21 @@
+{
+  "name": "hai-san-nha-but",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build --outDir .web && node scripts/build.mjs",
+    "dev": "npm run build && vite --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
